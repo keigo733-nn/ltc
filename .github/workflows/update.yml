@@ -2,7 +2,7 @@ name: 每週更新資料
 
 on:
   schedule:
-    - cron: '17 19 * * 0'   # 每週一 03:17（台灣時間）
+    - cron: '17 19 * * 1'   # 每週二 03:17（台灣時間）
   workflow_dispatch:         # 也可在 Actions 頁面按 Run workflow 手動更新
 
 permissions:

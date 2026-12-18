@@ -170,7 +170,7 @@ input:focus,select:focus,textarea:focus,button:focus-visible,a:focus-visible{out
 <body>
 <header>
 <div class="hwrap">
- <div class="brand"><div class="logo">🏡</div><div><h1>北北基桃 安養・長照機構查詢</h1><p><span class="hsub">台北・新北・基隆・桃園　</span><span id="hcount">832</span> 家機構｜更新 2026-11-19</p></div></div>
+ <div class="brand"><div class="logo">🏡</div><div><h1>北北基桃 安養・長照機構查詢</h1><p><span class="hsub">台北・新北・基隆・桃園　</span><span id="hcount">832</span> 家機構｜資料 2026-11（每年 1 月更新）</p></div></div>
  <div class="htools"><button class="fsz" id="fsz" title="放大字體">字 A<sup>+</sup></button></div>
 </div>
 <nav id="topnav">
@@ -205,7 +205,7 @@ input:focus,select:focus,textarea:focus,button:focus-visible,a:focus-visible{out
  <div class="box urgbox" id="urgentbox"><h3>🚨 醫院說要出院，急著找床？</h3>
  <ol style="margin:4px 0 10px;padding-left:20px"><li><b>今天就找醫院的「出院準備服務」</b>（問護理站或社工室）：可以在住院中就幫你轉介長照評估、推薦有床的機構，有些醫院能協助先轉到護理之家。</li>
  <li><b>同時打 1966</b>：說明「即將出院、需要 24 小時照顧」，請照管專員加快評估。</li>
- <li><b>按下面按鈕</b>：只列出「目前估計有空床、沒有評鑑或違規警示」的機構，有設定住家會照距離排。台北市優先看「即時空床」。</li>
+ <li><b>按下面按鈕</b>：只列出「目前估計有空床、沒有評鑑或違規警示」的機構，有設定住家會照距離排。台北市的護理之家、住宿式機構，請點卡片上的連結到臺北市官方系統看最新空床。</li>
  <li><b>一次打 5–10 家</b>，有床就先預約參觀、問能否保留床位；不要只等一家。</li>
  <li>真的一時找不到：可以問醫院能否延後出院幾天、先申請<b>機構喘息服務</b>（短期住幾天到幾週，長照 2 級以上有補助），或先住護理之家再慢慢找。</li></ol>
  <button class="btn p" id="urgent">🚨 只看現在可能有床的機構</button></div>
@@ -449,12 +449,12 @@ input:focus,select:focus,textarea:focus,button:focus-visible,a:focus-visible{out
   <div class="box"><h3>網頁上的「估計空床」怎麼算？</h3>
   <p>・<b>老人福利機構</b>：衛福部社家署名冊的<b>核定床數 − 實際收容人數</b>（截至 115 年 6 月）。這是半年前的快照，實際空床每天在變，一定要打電話確認。</p>
   <p>・<b>住宿式長照機構</b>：衛福部清冊只有<b>許可床</b>與<b>開放床</b>（115 年 9 月底），沒有入住人數。</p>
-  <p>・<b>護理之家</b>：只公開開放床數。</p><p>・<b>📡 榮民之家（4 家）</b>：取自退輔會「安養機構床位資訊」，分公費、自費、一般民眾床，有可申請床數與候住人數，每週更新。</p><p>・<b>📡 臺北市的護理之家與住宿式長照機構（30 家）</b>：直接取自臺北市衛生局「住宿長照機構查詢系統」，有<b>即時可收住床數、候床人數、平均等候天數、各房型價格</b>，由機構自行更新（卡片上有更新日期）。</p></div>
+  <p>・<b>護理之家</b>：只公開開放床數。</p><p>・<b>📡 榮民之家（4 家）</b>：取自退輔會「安養機構床位資訊」，分公費、自費、一般民眾床，有可申請床數與候住人數，每週更新。</p><p>・<b>🏥 臺北市的護理之家與住宿式長照機構（30 家）</b>：本站收錄臺北市衛生局「住宿長照機構查詢系統」的房型價格、特殊服務、可收管路。<b>空床、候床人數每天在變，本站不顯示</b>，請點卡片上的連結到官方系統看最新數字（由機構自行更新）。</p></div>
   <div class="box"><h3>想查即時空床可以用</h3>
   <p>・<b>1966 長照專線</b>：照管專員可協助媒合有床的機構。</p>
   <p>・<b>衛福部長照服務資源地理地圖</b>：<a href="https://ltcpap.mohw.gov.tw/" target="_blank" rel="noopener">ltcpap.mohw.gov.tw</a></p>
   <p>・<b>退輔會榮家床位資訊</b>：<a href="https://www.vac.gov.tw/lp-1792-1.html" target="_blank" rel="noopener">vac.gov.tw</a>（各榮家即時床位、候住人數）</p>
-  <p>・<b>臺北市住宿長照機構查詢系統</b>：<a href="https://ltcfacility.gov.taipei/" target="_blank" rel="noopener">ltcfacility.gov.taipei</a>（本站已整合其資料，可在官網登記候床）。</p>
+  <p>・<b>臺北市住宿長照機構查詢系統</b>：<a href="https://ltcfacility.gov.taipei/" target="_blank" rel="noopener">ltcfacility.gov.taipei</a>（各機構最新空床、候床人數，可在官網登記候床）。</p>
   <p>・打給機構時直接問「現在男／女床各有幾床、幾人房、要等多久」。</p></div>
 </section>
 
@@ -463,6 +463,7 @@ input:focus,select:focus,textarea:focus,button:focus-visible,a:focus-visible{out
  <ul><li>本站由家屬個人整理，非政府或任何機構官方網站，<b>不代表推薦或保證任何機構</b>。</li>
  <li>資料取自政府公開資料與各機構公開資訊，可能有延遲或錯誤；床位、收費、規定請<b>以機構與主管機關最新公告為準</b>，入住前務必親自參觀、確認契約。</li>
  <li>評鑑、違規與新聞標示僅供參考，不代表機構現況；如機構認為資料有誤，歡迎來信更正。</li>
+ <li><b>資料更新</b>：機構名冊、床數、評鑑、違規公告、收費<b>每年 1 月更新一次</b>（目前為 2026 年 11 月整理的資料）；榮家床位與長照新聞<b>每週自動更新</b>。入住前請向機構及主管機關確認最新評鑑與違規紀錄。</li>
  <li>隱私：本站不需登入、不收集個人資料；「我的最愛」「註記」「比較」只存在你自己的瀏覽器，清除瀏覽資料就會消失。</li></ul></div>
   <div class="box"><h3>資料來源</h3>
   <ul>
@@ -472,7 +473,7 @@ input:focus,select:focus,textarea:focus,button:focus-visible,a:focus-visible{out
   <li>臺北市衛生局〈立案一般護理之家一覽表〉、新北市衛生局〈一般護理之家清冊（115.11.02）〉、桃園市衛生局〈一般護理之家基本資料〉、衛福部〈114年度一般護理之家評鑑結果〉（基隆）</li>
   <li>新北市〈社區式長照機構名冊 115.7.31〉、桃園市社會局〈日間照顧、小規模多機能服務提供單位名冊〉；臺北市、基隆市日照中心請洽 1966</li>
   <li>臺北市政府〈大臺北地區老人安養居住服務資源名冊〉（榮民之家）</li>
-  <li>臺北市衛生局〈住宿長照機構查詢系統〉ltcfacility.gov.taipei：即時床位、候床、房型價格</li>
+  <li>臺北市衛生局〈住宿長照機構查詢系統〉ltcfacility.gov.taipei：房型價格、特殊服務（空床與候床變動快，請直接到官網查詢）</li>
   <li>新北市〈一般護理之家暨住宿式長照機構收費基準〉（114年2月修訂）</li>
   <li>收費、房型、保證金、照片：自動擷取自機構官網並人工檢查，附來源連結；可能過時，<b>以機構報價為準</b>。</li>
   <li>舊資料參考：網友網站 care-old.org 的機構整理與參訪紀錄（約 2015–2020 年），僅供參考，價格多已調漲</li>
@@ -523,12 +524,12 @@ function toggleCmp(id){id=+id;const i=CMP.indexOf(id);if(i>=0)CMP.splice(i,1);el
 document.addEventListener('click',e=>{const s=e.target.closest('.star');if(s)toggleCmp(s.dataset.id)});
 // helpers
 const vacPub=d=>d.vbeds?d.vbeds.rows.filter(r=>/民眾/.test(r.type)).reduce((a,r)=>a+(r.avail||0),0):null;
-const vac=d=>d.live?d.live.empty:d.vbeds?vacPub(d):(d.kind==='老人福利機構'&&d.occ!=null&&d.beds?Math.max(0,d.beds-d.occ):null);
+const vac=d=>d.vbeds?vacPub(d):(d.kind==='老人福利機構'&&d.occ!=null&&d.beds?Math.max(0,d.beds-d.occ):null);
 const latestEval=d=>{const n=(d.notice||[]).find(x=>x.type==='eval');return n?n.grade:(d.eval||'')};const badEval=d=>/丙|丁|不合格/.test(latestEval(d));const goodEval=d=>!badEval(d)&&/優|甲/.test(d.eval||'');const hasViol=d=>(d.notice||[]).some(x=>x.type==='viol');const flagged=d=>badEval(d)||hasViol(d)||(d.news&&d.news.length);
 function minPrice(d){const ns=[];if(d.live)Object.values(d.live.p).forEach(v=>{if(v)ns.push(v)});(d.fee||[]).concat(d.reports||[]).forEach(f=>{String(f).replace(/(\d{2}),?(\d{3})\s*元?/g,(m,a,b)=>{const n=+(a+b);if(n>=15000&&n<=90000)ns.push(n)})});return ns.length?Math.min(...ns):null}
 function shortName(n){return n.replace(/[(（][^)）]*[)）]/g,'').replace(/^.*?(附設|承辦|辦理)/,'').trim()}
 function dateLine(d){const p=[];
- if(d.live)p.push('即時床位 '+d.live.upd);
+ if(d.live)p.push('房型價格 '+d.live.upd+'（空床請看官方）');
  else if(d.kind==='老人福利機構')p.push('床位與收容人數 115年6月（社家署名冊）');
  else if(d.kind==='住宿式長照機構')p.push('床位 115年9月（衛福部清冊）');
  else if(d.kind==='護理之家')p.push('床位 '+(d.city==='新北市'?'115年11月':'衛生局清冊')+'（無入住人數）');
@@ -539,7 +540,7 @@ function dateLine(d){const p=[];
  return `<div class="datel">🗓️ ${p.map(esc).join('｜')}</div>`}
 function card(d,why){
  const v=vac(d),ini=shortName(d.name.replace('國軍退除役官兵輔導委員會','')).replace(/^(財團法人|臺北市|台北市|新北市|基隆市|桃園市|私立|市立)+/g,'').slice(0,1)||'·';
- let vb='';if(d.vbeds){const p=vacPub(d);vb=`<span class="vac" style="background:${p>0?'var(--ok)':'#8a8f94'}">${p>0?'民眾床可申請 '+p:'民眾床目前額滿'}</span>`}else if(d.live)vb=`<span class="vac" style="background:${d.live.empty>0?'var(--ok)':'#8a8f94'}">${d.live.empty>0?'即時空床 '+d.live.empty:'目前滿床'}</span>`;else if(v!=null)vb=`<span class="vac" style="background:${v>0?'var(--ok)':'#8a8f94'}">${v>0?'估計空床 '+v:'估計滿床'}</span>`;
+ let vb='';if(d.vbeds){const p=vacPub(d);vb=`<span class="vac" style="background:${p>0?'var(--ok)':'#8a8f94'}">${p>0?'民眾床可申請 '+p:'民眾床目前額滿'}</span>`}else if(d.live)vb=`<span class="vac" style="background:#5b7fa6">空床看官方</span>`;else if(v!=null)vb=`<span class="vac" style="background:${v>0?'var(--ok)':'#8a8f94'}">${v>0?'估計空床 '+v:'估計滿床'}</span>`;
  const tags=(d.tags||[]).map(t=>`<span class="tag">${t}</span>`).join('')+`<span class="tag a">${esc(d.attr)}</span>`+(badEval(d)?`<span class="tag w">⚠️ 評鑑${esc(latestEval(d).replace(/\d+年/,''))}</span>`:'')+(hasViol(d)?'<span class="tag w">🚩 違規公告</span>':'')+(d.news&&d.news.length?`<span class="tag w">📰 負面新聞 ${d.news.length}</span>`:'')+(d.rooms||[]).map(r=>`<span class="tag r">${r}</span>`).join('');
  let bedline='';
  if(d.kind==='老人福利機構')bedline=`核定 <span>${d.beds}</span> 床${d.occ!=null?`・收容 <span>${d.occ}</span> 人`:''}${d.b?'<br>'+['安養','養護','長照','失智'].map((n,i)=>{const k=['b_an','b_yh','b_lt','b_dm'][i];return d.b[k]>1?`${n} ${d.b[k]}`:''}).filter(Boolean).join('・'):''}`;
@@ -547,7 +548,7 @@ function card(d,why){
  else if(d.kind==='榮民之家'&&d.vbeds){const o=d.vbeds.rows.reduce((a,r)=>a+(r.open||0),0),s=d.vbeds.rows.reduce((a,r)=>a+(r.res||0),0);bedline=`開放 <span>${o}</span> 床・現住 <span>${s}</span> 人（${esc(d.vbeds.upd)}）`}
  else if(d.kind==='榮民之家')bedline=d.beds?`約 <span>${d.beds}</span> 床<span class="muted">（104 年資料）</span>`:'床數請洽榮家';
  else if(d.beds)bedline=`開放 <span>${d.beds}</span> 床`;
- const lv=d.live?`<div class="fee" style="background:#eef6f2;border-color:#b9d6c8"><b>📡 臺北市即時資料（${esc(d.live.upd)} 更新）</b><br>可收住 <b>${d.live.empty}</b> 床・住民 ${d.live.res}/${d.live.beds}${d.live.wait?`・候床 ${d.live.wait} 人`:''}${d.live.days?`・平均等候 ${d.live.days} 天`:''}<br>${Object.entries(d.live.p).filter(([k,v])=>v).map(([k,v])=>`${k==='5'?'5人以上房':k+'人房'} ${fmt(v)}`).join('・')}${d.live.spec?`<br>特殊服務：${esc(d.live.spec)}`:''}${d.live.tubes?`<br>可收管路：${esc(d.live.tubes)}`:''}<br><a href="https://ltcfacility.gov.taipei/agency/${d.live.id}" target="_blank" rel="noopener">看官方詳細資料與照片 →</a></div>`:'';
+ const lv=d.live?`<div class="fee" style="background:#eef6f2;border-color:#b9d6c8"><b>🏥 臺北市衛生局資料（${esc(d.live.upd)} 擷取）</b><br><a href="https://ltcfacility.gov.taipei/agency/${d.live.id}" target="_blank" rel="noopener"><b>👉 看最新空床、候床人數（臺北市官方）</b></a><br>${Object.entries(d.live.p).filter(([k,v])=>v).map(([k,v])=>`${k==='5'?'5人以上房':k+'人房'} ${fmt(v)}`).join('・')}${d.live.spec?`<br>特殊服務：${esc(d.live.spec)}`:''}${d.live.tubes?`<br>可收管路：${esc(d.live.tubes)}`:''}<br><a href="https://ltcfacility.gov.taipei/agency/${d.live.id}" target="_blank" rel="noopener">看官方詳細資料與照片 →</a></div>`:'';
  const vbk=d.vbeds?`<div class="fee" style="background:#eef3fa;border-color:#c5d3ea"><b>📡 退輔會床位資訊（${esc(d.vbeds.upd)} 抓取）</b><table class="vbt"><tr><th>床位</th><th>開放</th><th>可申請</th><th>候補</th></tr>${d.vbeds.rows.slice().sort((a,b)=>(/民眾/.test(b.type)-/民眾/.test(a.type))).map(r=>`<tr class="${/民眾/.test(r.type)?'pub':''}"><td>${esc(r.type.replace(/-在地老化.*$/,'（在地老化）'))}</td><td>${r.open??'-'}</td><td><b>${r.avail??'-'}</b></td><td>${r.wait??'-'}</td></tr>`).join('')}</table><div class="muted" style="font-size:11.5px">標「民眾」的才是一般民眾可申請的床位；公費、自費是給榮民（眷）。「可申請」已扣掉現住、辦理入住中的人數。</div><a href="https://www.vac.gov.tw/lp-1792-1.html" target="_blank" rel="noopener">看退輔會最新床位 →</a></div>`:'';
  const fee=d.fee?`<div class="fee"><b>官網收費摘錄</b>${d.fee_src?` <a href="${esc(d.fee_src)}" target="_blank" rel="noopener">來源</a>`:''}<ul>${d.fee.slice(0,8).map(f=>`<li>${esc(f)}</li>`).join('')}</ul></div>`:'';
  const od=d.old&&PUBLIC?`<div class="muted" style="font-size:12px">🕰️ care-old.org 有這家 2015–2020 年的網友參訪紀錄：<a href="${esc(d.old.link)}" target="_blank" rel="noopener">看原文</a></div>`:d.old?`<details class="fee" style="background:#f7f6f2"><summary><b>🕰️ 舊資料參考</b>（網友整理 care-old.org，約 ${d.old.visit?'民國'+esc(d.old.visit.date.split('.')[0])+'年參訪':'2015–2020 年'}，價格多已調漲）</summary>${d.old.fee?`<div>${esc(d.old.fee)}</div>`:''}${d.old.visit?`<div style="margin-top:4px">參訪：${d.old.visit.price?esc(d.old.visit.price)+'；':''}異味 ${esc(d.old.visit.odor||'-')}/10、採光 ${esc(d.old.visit.light||'-')}/10${d.old.visit.bath?'、洗澡 '+esc(d.old.visit.bath):''}</div>`:''}<a href="${esc(d.old.link)}" target="_blank" rel="noopener">原文</a></details>`:'';
@@ -587,7 +588,7 @@ function match(d){
  if(st.dist.size&&!st.dist.has(d.city.slice(0,2)+' '+d.dist))return false;
  const a=$('#attr').value;if(a){if(a==='私'){if(!/私立|長照法人/.test(d.attr))return false}else if(!d.attr.includes(a))return false}
  if(st.tag.size&&!(d.tags||[]).some(t=>st.tag.has(t)))return false;
- if($('#c-vac').checked&&!(vac(d)>0))return false;
+ if($('#c-vac').checked&&!d.live&&!(vac(d)>0))return false;
  if($('#c-fee').checked&&!d.fee)return false;
  if($('#c-site').checked&&!d.site)return false;
  if($('#c-good').checked&&!goodEval(d))return false;
@@ -600,7 +601,7 @@ function render(reset){if(!DATA.length)return;if(reset)shown=48;let L=DATA.filte
  L.sort((a,b)=>s==='name'?a.name.localeCompare(b.name,'zh-Hant'):s==='near'?near(a,b):s==='beds'?(b.beds||0)-(a.beds||0):s==='fee'?((b.fee?1:0)-(a.fee?1:0))||((b.img?1:0)-(a.img?1:0)):((flagged(a)?1:0)-(flagged(b)?1:0))||((vac(b)??-1)-(vac(a)??-1))||((b.open_beds||b.beds||0)-(a.open_beds||a.beds||0)));
  if(s==='near'&&!homeLL())toast('請先在上方設定「我家在」哪一區');
  const tb=L.reduce((t,d)=>t+(d.kind==='住宿式長照機構'?(d.open_beds||0):(d.beds||0)),0),tv=L.reduce((t,d)=>t+(vac(d)||0),0);
- $('#stats').innerHTML=`<div>符合 <b>${L.length}</b> 家</div><div>床數合計 <b>${tb.toLocaleString()}</b></div><div>空床（估計＋即時）<b>${tv.toLocaleString()}</b></div><div>有收費資料 <b>${L.filter(d=>d.fee).length}</b> 家</div>`;
+ $('#stats').innerHTML=`<div>符合 <b>${L.length}</b> 家</div><div>床數合計 <b>${tb.toLocaleString()}</b></div><div>估計空床（僅參考）<b>${tv.toLocaleString()}</b></div><div>有收費資料 <b>${L.filter(d=>d.fee).length}</b> 家</div>`;
  $('#grid').innerHTML=L.length?L.slice(0,shown).map(d=>card(d)).join(''):'<div class="box" style="margin:10px 0"><p>找不到符合的機構。試試只打名稱中的兩三個字，或取消上方的篩選。</p><p>⚠️ <b>如果是朋友介紹、路上看到的「養護所」查不到</b>：本站收錄的是政府立案名冊，查不到有可能是<b>未立案</b>（沒有消防、人力、評鑑把關）。請打機構所在縣市社會局或 1966 確認是否合法立案，也可以要求機構出示「設立許可證書」。</p></div>';$('#more').style.display=L.length>shown?'':'none'}
 $('#more').onclick=()=>{shown+=48;render()};
 ['#q','#attr','#sort','#c-vac','#c-fee','#c-site','#c-good','#c-nobad','#c-noflag','#c-mk'].forEach(s=>$(s).addEventListener('input',()=>render(true)));
@@ -640,7 +641,7 @@ function recommend(){
   if(goodEval(d)){s+=4;why.push('評鑑'+d.eval.replace(/\d+年/,''))}if(badEval(d))s-=15;if(hasViol(d))s-=15;if(d.news&&d.news.length)s-=5;
   if(A.pub==='pub'&&/公立|公設|財團/.test(d.attr)){s+=6;why.push(d.attr)}
   const mp=minPrice(d);if(mp&&bud){if(mp<=bud*1000){s+=5;why.push('收費 '+fmt(mp)+' 元起，在預算內')}else s-=3}
-  if(d.live&&A.tube==='tr'&&/氣切/.test(d.live.tubes)){s+=4;why.push('可收氣切')}if(d.live&&A.dem==='wander'&&/失智/.test(d.live.spec)){s+=4;why.push('提供失智照護')}if(d.live){s+=2;why.push('有即時床位資料')}
+  if(d.live&&A.tube==='tr'&&/氣切/.test(d.live.tubes)){s+=4;why.push('可收氣切')}if(d.live&&A.dem==='wander'&&/失智/.test(d.live.spec)){s+=4;why.push('提供失智照護')}if(d.live){s+=1;why.push('可到臺北市官方系統查空床')}
   if(d.fee)s+=1.5;if(t.includes('失智照顧')&&A.dem==='wander')why.push('有失智專區');
   return {d,s,why}}).sort((a,b)=>b.s-a.s).slice(0,10);
  $('#advice').innerHTML=`<div class="box"><h3>建議方向</h3>${adv.map(a=>`<p>${a}</p>`).join('')}<p class="muted">以下 10 家依距離、空床、評鑑、預算綜合排序，建議全部加入比較後逐一打電話。</p></div>`;
@@ -677,9 +678,9 @@ function renderCmp(){$('#ncmp').textContent=CMP.length;const box=$('#cmpbox');co
  h+=row('類型',d=>`<td>${esc(d.kind)}・${esc(d.attr)}<br>${(d.tags||[]).join('、')}</td>`);
  h+=row('地址／電話',d=>`<td>${esc(d.addr||d.city+d.dist)}<br>${esc(d.tel||'')}</td>`);
  h+=row('距離',d=>{const k=dkm(d);return `<td>${k!=null?'約 '+Math.max(1,Math.round(k))+' 公里':'（設定我家位置）'}</td>`});
- h+=row('床位',d=>`<td>${d.live?`即時可收住 ${d.live.empty}・候床 ${d.live.wait}・平均等 ${d.live.days} 天`:d.kind==='老人福利機構'?`核定 ${d.beds}・收容 ${d.occ??'-'}・估計空床 ${vac(d)??'-'}`:d.kind==='住宿式長照機構'?`開放 ${d.open_beds}`:(d.beds||'-')}</td>`);
+ h+=row('床位',d=>`<td>${d.live?`<a href="https://ltcfacility.gov.taipei/agency/${d.live.id}" target="_blank" rel="noopener">看臺北市官方最新空床 →</a>`:d.kind==='老人福利機構'?`核定 ${d.beds}・收容 ${d.occ??'-'}・估計空床 ${vac(d)??'-'}`:d.kind==='住宿式長照機構'?`開放 ${d.open_beds}`:(d.beds||'-')}</td>`);
  h+=row('評鑑',d=>`<td>${esc(d.eval||'—')}</td>`);
- h+=row('已知價格',d=>`<td>${d.live?Object.entries(d.live.p).filter(([k,v])=>v).map(([k,v])=>`${k==='5'?'5人以上房':k+'人房'} ${fmt(v)}`).join('<br>')+'<br><span class=muted>北市即時資料</span>':(d.fee?d.fee.slice(0,4).map(esc).join('<br>'):'—')}</td>`);
+ h+=row('已知價格',d=>`<td>${d.live?Object.entries(d.live.p).filter(([k,v])=>v).map(([k,v])=>`${k==='5'?'5人以上房':k+'人房'} ${fmt(v)}`).join('<br>')+'<br><span class=muted>臺北市衛生局資料</span>':(d.fee?d.fee.slice(0,4).map(esc).join('<br>'):'—')}</td>`);
  h+='<tr class="sec"><td colspan="'+(L.length+1)+'">📞 電話訪查（自己填）</td></tr>';
  FIELDS.forEach(([k,t])=>{h+=row(t,d=>`<td><input type="text" data-n="${d.id}|${k}" value="${esc((NOTES[d.id]||{})[k]||'')}"></td>`)});
  h+='<tr class="sec"><td colspan="'+(L.length+1)+'">👀 參觀檢查</td></tr>';
@@ -724,7 +725,7 @@ function renderFav(){const f=$('#favf').value;nfav();const ids=Object.keys(MARKS
  const L=ids.map(id=>[id,DATA.find(d=>String(d.id)===id)]).filter(x=>x[1]).sort((a,b)=>STATUS.indexOf(MARKS[a[0]].status)-STATUS.indexOf(MARKS[b[0]].status));
  $('#favbox').innerHTML='<div class="fgrid">'+L.map(([id,d])=>{const m=MARKS[id],k=dkm(d);
   return `<div class="fcard st-${esc(m.status||'未問')}" id="fr-${id}"><div class="fhead"><div><b>${esc(d.name)}</b><div class="muted">${esc(d.city.slice(0,2)+' '+d.dist)}${k!=null?'・約'+Math.max(1,Math.round(k))+'公里':''}　☎️ ${d.tel?`<a href="tel:${esc(d.tel.replace(/[^\d#+]/g,''))}">${esc(d.tel)}</a>`:'名冊無電話，查 Google 地圖或問 1966'}</div>
-  <div class="muted">${d.live?`📡 北市即時：可收住 ${d.live.empty} 床（${esc(d.live.upd)}）`:vac(d)!=null?`名冊估計空床 ${vac(d)}（115/6，僅參考）`:''}${flagged(d)?' <span class="tag w">⚠️ 有公告／新聞</span>':''}${badEval(d)?' <span class="tag w">評鑑偏低</span>':''}</div></div>
+  <div class="muted">${d.live?`空床請看<a href="https://ltcfacility.gov.taipei/agency/${d.live.id}" target="_blank" rel="noopener">臺北市官方系統</a>`:vac(d)!=null?`名冊估計空床 ${vac(d)}（115/6，僅參考）`:''}${flagged(d)?' <span class="tag w">⚠️ 有公告／新聞</span>':''}${badEval(d)?' <span class="tag w">評鑑偏低</span>':''}</div></div>
   <div style="text-align:right;font-size:12px"><a href="#" data-fav="${id}" style="color:var(--warn)">移出</a><br><a href="#" data-pub="${id}">📢 公開回報</a></div></div>
   <div class="fform">${FAVF.map(([f,l])=>`<label>${l}${fieldHTML(id,f,l,m)}</label>`).join('')}</div>
   <div class="muted" style="font-size:11.5px">最後更新：${who(m.by)} ${m.at?new Date(m.at).toLocaleString('zh-TW',{month:'numeric',day:'numeric',hour:'2-digit',minute:'2-digit'}):''}</div></div>`}).join('')+'</div>'}

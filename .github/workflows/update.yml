@@ -18,10 +18,12 @@ jobs:
           python-version: '3.12'
       - name: 更新榮家床位與長照新聞
         run: python update.py
+      - name: 重新產生縣市頁面（給 Google 看）
+        run: python gen_pages.py
       - name: 有變動才存檔
         run: |
           git config user.name "ltc-bot"
           git config user.email "ltc-bot@users.noreply.github.com"
-          git add index.html
+          git add index.html *.html
           git diff --cached --quiet && echo "沒有變動" || git commit -m "每週自動更新 $(date +%F)"
           git push
